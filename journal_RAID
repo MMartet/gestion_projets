@@ -1,0 +1,5 @@
+Un journal RAID est pertinent pour de petits projets:
+R => Risque    => 
+A => Action    =>(verbe)=> Paramétrer le FW pour installer le connecteur Palo-Alto pour faire de la MFA pour le VPN
+I => Issue     => (ce qui peut arriver)=> Le fait que avec un KeePass local (avant VPN), si le PC crame, la graine MFA sera perdu.
+D => Décisions => Décision de la Direction (par exemple pour faire de la MFA, la Décision peut être prise d'utiliser un outil déjà déployé
